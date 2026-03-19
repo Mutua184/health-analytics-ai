@@ -1,0 +1,11 @@
+age,blood_pressure,specific_gravity,albumin,sugar,red_blood_cells,hypertension,diabetes_anemia,class
+48,80,1.020,1,0,normal,1,0,1,ckd
+60,70,1.010,4,0,abnormal,1,1,1,ckd
+45,80,1.020,2,1,normal,0,0,0,notckd
+38,60,1.025,0,0,normal,0,0,0,notckd
+72,90,1.010,3,2,abnormal,1,1,1,ckd
+50,70,1.020,0,0,normal,0,0,0,notckd
+30,60,1.025,0,0,normal,0,0,0,notckd
+65,90,1.010,2,1,abnormal,1,1,1,ckd
+55,80,1.020,1,0,normal,0,0,0,notckd
+40,70,1.025,0,0,normal,0,0,0,notckd

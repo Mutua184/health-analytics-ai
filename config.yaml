@@ -1,0 +1,24 @@
+cookie:
+  expiry_days: 30
+  key: your_cookie_key
+  name: health_analytics_cookie
+credentials:
+  usernames:
+    lykan:
+      email: user1@example.com
+      first_name: kelvin
+      last_name: mutua
+      logged_in: false
+      password: $2b$12$pEUhu2.aHND5e11KgnmyYu.rzJBO10lxI7B8rsUUXh5Lk2AkqFxky
+      password_hint: abcdefgh
+      roles: null
+    lykann:
+      email: user2@example.com
+      first_name: kelvin
+      last_name: mutua
+      logged_in: false
+      password: $2b$12$COCgDpJA57tYfC4MKf1pqumpmXwhr7azVc6BeJCw/a8iz/VcVZXKy
+      password_hint: abc
+      roles: null
+preauthorized:
+- admin@yourcompany.com

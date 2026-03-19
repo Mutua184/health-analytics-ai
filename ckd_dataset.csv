@@ -1,0 +1,7 @@
+age,bp,sg,al,su,rbc,pc,pcc,ba,bgr,bu,sc,sod,pot,hemo,pcv,wbcc,rbcc,htn,dm,cad,appet,pe,ane,class
+48,80,1.02,1,0,normal,normal,notpresent,notpresent,121,36,1.2,137,4.5,15.4,44,7800,5.2,yes,yes,no,good,no,no,ckd
+7,50,1.02,4,0,normal,normal,notpresent,notpresent,490,18,1.8,135,3.9,11.3,38,6000,5.4,yes,no,no,good,no,no,ckd
+62,80,1.01,2,3,abnormal,normal,present,notpresent,380,60,2.1,134,3.5,9.6,31,7500,4.6,no,yes,no,poor,yes,yes,ckd
+48,70,1.02,3,0,normal,abnormal,notpresent,notpresent,290,53,1.8,131,3.3,11.2,32,6700,3.9,no,no,no,good,no,no,ckd
+51,80,1.02,1,0,normal,normal,notpresent,notpresent,490,24,1.0,139,4.6,15.8,44,7300,5.3,yes,yes,no,good,no,no,notckd
+45,70,1.02,1,0,normal,normal,notpresent,notpresent,260,56,1.4,136,4.4,13.4,40,6900,4.9,no,no,no,good,no,no,notckd
